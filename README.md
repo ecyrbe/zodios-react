@@ -6,7 +6,7 @@
  </p>
  
  <p align="center">
-    React hooks for zodios backed by <a src="https://react-query.tanstack.com/" >react-query</a>
+    React hooks for zodios backed by <a src="https://tanstack.com/query/latest" >react-query</a>
  </p>
  
  <p align="center">
